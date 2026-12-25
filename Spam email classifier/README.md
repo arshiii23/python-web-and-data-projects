@@ -25,5 +25,5 @@ python main.py
 - The vocabulary is built before the train/test split
 - Only classifies the sample text written in the code
 
-  ##Author
- #Arsheen Shaikh
+ ## Author
+**Arsheen Shaikh**
