@@ -1,94 +1,36 @@
-Chat Application
+# Terminal Chat Application
 
-A real-time client-server chat application built using Python sockets. This project demonstrates the fundamentals of network programming, socket communication, and real-time messaging between two systems.
+A client-server chat program built with Python sockets to learn network programming.
 
+## Features
+- Server and client exchange text messages over TCP
+- Runs in the terminal on the same computer (localhost)
 
----
+## Technologies
+Python, socket programming, TCP
 
-Features
+## How to Run
+Open a terminal in this project folder and start the server:
 
-Real-time messaging
+```bash
+python server.py
+```
 
-Client-server architecture
+Then open a second terminal in the same folder and start the client:
 
-Localhost communication
+```bash
+python client.py
+```
 
-Simple and beginner-friendly
+## Limitations
+- One client at a time
+- Messages are not encrypted
+- No username authentication
 
-Lightweight terminal-based application
-
-Built using Python socket programming
-
-
-
----
-
-Technologies Used
-
-Python
-
-Socket Programming
-
-TCP/IP Protocol
-
-
-
----
-
-Project Structure
-
-chat_application/
-│── server.py
-│── client.py
-│── README.md
-
-
----
-
-How It Works
-
-The server waits for incoming client connections.
-
-The client connects to the server using localhost and port number.
-
-Both users can send and receive messages in real time.
-
----
-
-Concepts Learned
-
-Socket Programming
-
-TCP Communication
-
-Client-Server Architecture
-
-Networking Basics
-
-Real-Time Communication
-
-Python Networking Libraries
-
-
-
----
-
-Future Improvements
-
-GUI using Tkinter or PyQt
-
-Multi-client support
-
-Message encryption
-
-File sharing
-
-Online chat rooms
-
-Username authentication
-
-
----
+## Future Improvements
+- Multi-client support
+- Graphical interface
+- Encrypted messages
 
 Author
 
