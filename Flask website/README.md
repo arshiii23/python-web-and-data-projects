@@ -1,71 +1,26 @@
-Flask Website
+# Flask Starter Website
 
-A beginner-friendly web application built using Flask, a lightweight Python web framework. This project demonstrates the basics of backend web development, routing, and running a local web server using Python.
+A small website built with Flask to learn routing and running a local web server.
 
+## Technologies
+Python, Flask
 
----
+## How to Run
+Open a terminal in this project folder, then run:
 
-Features
+```bash
+pip install flask
+python app.py
+```
 
-Simple Flask web server
+Then open http://127.0.0.1:5000 in your browser.
 
-URL routing
-
-Localhost hosting
-
-Beginner-friendly project
-
-Lightweight and fast
-
-Easy to customize
-
-
-
----
-
-Technologies Used
-
-Python
-
-Flask
-
-
----
-
-Concepts Learned
-
-Flask Basics
-
-Web Servers
-
-URL Routing
-
-Backend Development
-
-Python Web Frameworks
-
-Localhost Hosting
-
-
-
----
-
-Future Improvements
-
-Add HTML templates
-
-Add CSS styling
-
-Create multiple pages
-
-Add forms and user input
-
-Connect database
-
-Deploy website online
-
----
-
+## Future Improvements
+- HTML templates and CSS styling
+- More pages
+- Forms and user input
+- Database connection
+  
 Author
 Arsheen Shaikh
 ---
