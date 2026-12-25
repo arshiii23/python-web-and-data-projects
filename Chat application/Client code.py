@@ -1,17 +1,19 @@
 import socket
 
-client = socket.socket()
+with socket.socket() as client:
+    client.connect(("127.0.0.1", 9999))
+    print("Connected to server. Type bye to quit.")
 
-client.connect(("127.0.0.1", 9999))
+    while True:
+        message = ""
+        while not message:
+            message = input("You: ").strip()
+        client.sendall(message.encode())
+        if message.lower() == "bye":
+            break
 
-print("Connected to server")
-
-while True:
-
-    message = input("You: ")
-
-    client.send(message.encode())
-
-    reply = client.recv(1024).decode()
-
-    print("Server:", reply)
+        reply = client.recv(1024).decode()
+        if not reply or reply.lower() == "bye":
+            print("Chat ended")
+            break
+        print("Server:", reply)
